@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "sitepulse-data-studio": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "sitepulsedigital/sitepulse-revenue-ai-auditor,sitepulsedigital/bulk-email-deliverability-dmarc-guard,sitepulsedigital/ai-agent-llms-txt-schema-generator,sitepulsedigital/saas-pricing-tier-monitor,sitepulsedigital/ssl-security-headers-soc2-auditor,sitepulsedigital/b2b-hiring-tech-trigger-monitor,sitepulsedigital/ecommerce-store-conversion-cro-auditor,sitepulsedigital/sec-edgar-filings-insider-tracker,sitepulsedigital/global-domain-whois-rdap-brand-monitor,sitepulsedigital/local-business-seo-schema-auditor,sitepulsedigital/saas-changelog-feature-monitor"
+      ],
+      "env": {
+        "APIFY_TOKEN": "YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
