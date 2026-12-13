@@ -1,10 +1,10 @@
-# MCP Business, Finance, Ecommerce & SEO Data APIs Hub (11 Zero-Proxy Tools)
+# MCP Business, Finance, Crypto, Ecommerce & SEO Data APIs Hub (13 Zero-Proxy Tools)
 
-[![11 Live Cloud & MCP APIs](https://img.shields.io/badge/MCP_%26_Apify_APIs-11_Tools-0a0a0a?style=flat-square)](https://apify.com/sitepulsedigital)
+[![13 Live Cloud & MCP APIs](https://img.shields.io/badge/MCP_%26_Apify_APIs-13_Tools-0a0a0a?style=flat-square)](https://apify.com/sitepulsedigital)
 [![Free Browser Utilities](https://img.shields.io/badge/Free_Web_Tools-sitepulsedigital.com-059669?style=flat-square)](https://sitepulsedigital.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
 
-Drop-in **Model Context Protocol (MCP)** configuration & API directory giving **Claude Desktop, Cursor, Windsurf, Antigravity, LangChain, CrewAI, and n8n** instant zero-proxy access to 11 structured business intelligence APIs:
+Drop-in **Model Context Protocol (MCP)** configuration & API directory giving **Claude Desktop, Cursor, Windsurf, Antigravity, LangChain, CrewAI, and n8n** instant zero-proxy access to **13 structured multi-industry APIs**:
 
 | # | Category | Tool / API | Direct Link |
 | :-: | :--- | :--- | :--- |
@@ -19,13 +19,14 @@ Drop-in **Model Context Protocol (MCP)** configuration & API directory giving **
 | 9 | **Domains & Brand** | Global Domain WHOIS/RDAP, Expiry & DNSSEC Monitor | [Run API](https://apify.com/sitepulsedigital) |
 | 10 | **Local SEO** | LocalBusiness JSON-LD, GBP & NAP Schema Auditor | [Run API](https://apify.com/sitepulsedigital) |
 | 11 | **Product Intel** | SaaS Changelog & Feature Release Velocity Monitor | [Run API](https://apify.com/sitepulsedigital) |
-
-## Connect in 10 Seconds (Claude Desktop / Cursor / n8n MCP)
-Copy [`mcp_config.example.json`](mcp_config.example.json) into your MCP client config and set your Apify token.
+| 12 | **Crypto / DeFi** | DeFiLlama Protocol TVL, Chain Share & 7d Momentum Monitor | [Run API](https://apify.com/sitepulsedigital) |
+| 13 | **Dev / Supply Chain** | GitHub Repo Health, License & Maintenance Velocity Auditor | [Run API](https://apify.com/sitepulsedigital) |
 
 ## Free Browser Tools & Open-Source CLIs
 - **6 Free Browser Tools & Live Hero Grader:** [sitepulsedigital.com](https://sitepulsedigital.com)
 - **AI-Search & DMARC CLI:** [neymarjr410/ai-search-dmarc-auditor](https://github.com/neymarjr410/ai-search-dmarc-auditor)
 - **SEC EDGAR Insider CLI:** [neymarjr410/sec-edgar-insider-cli](https://github.com/neymarjr410/sec-edgar-insider-cli)
 - **Shopify CRO Pixel CLI:** [neymarjr410/shopify-cro-pixel-auditor](https://github.com/neymarjr410/shopify-cro-pixel-auditor)
+- **DeFi TVL Protocol CLI:** [neymarjr410/defi-tvl-protocol-cli](https://github.com/neymarjr410/defi-tvl-protocol-cli)
+- **GitHub Repo Health CLI:** [neymarjr410/github-repo-health-auditor](https://github.com/neymarjr410/github-repo-health-auditor)
 - **Commercial n8n + Python Agency Automation Kit (`$49`):** [sitepulsedigital.gumroad.com/l/ai-lead-audit-kit](https://sitepulsedigital.gumroad.com/l/ai-lead-audit-kit)
